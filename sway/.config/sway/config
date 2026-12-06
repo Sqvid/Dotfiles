@@ -387,8 +387,8 @@ bindsym $mod+r mode "Resize"
     for_window [class="Mathematica"] floating enable
 
     # Assign a default output/workspace for specific programs.
-    assign [class="Spotify"] workspace $workspace10
-    assign [class="discord"] workspace $workspace9
+    assign [app_id="[Ss]potify"] workspace $workspace10
+    assign [app_id="[Dd]iscord"] workspace $workspace9
 
     # Inhibit idle when fullscreen.
     for_window [app_id="^.*"] inhibit_idle fullscreen
